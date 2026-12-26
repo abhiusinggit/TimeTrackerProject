@@ -8,4 +8,5 @@ dependencies = [
     "anthropic>=2.25.0",
     "fastapi>=0.168.5",
     "fastmcp>=4.2.11",
+    "uvicorn[standard]>=0.58.0",
 ]
