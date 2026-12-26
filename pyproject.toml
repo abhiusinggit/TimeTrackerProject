@@ -1,0 +1,10 @@
+[project]
+name = "time-track-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "anthropic>=2.25.0",
+    "fastmcp>=4.2.11",
+]
